@@ -1,29 +1,42 @@
-[![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)](https://rishavchanda.io)
-<h1 align="center">Hi 👋, I'm Arulpathi A</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://www.aalpha.net/wp-content/uploads/2020/12/full-stack-development.gif">
+# Hi, I'm Arulpathi A
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arulpathi&label=Profile%20views&color=0e75b6&style=flat" alt="arulpathi" /> </p>
+**Software Engineer at TCS | Applied AI / GenAI & Python Backend Development**
 
-- 🌱 I’m currently learning **Machine learning, React js**
+Chennai, India · B.E. Computer Science and Engineering, PSG College of Technology
 
-- 💬 Ask me about **Python, HTML,CSS,C**
+I work on enterprise banking backend services and legacy modernization in .NET and C#. Outside work, I build and evaluate AI applications in Python, with a focus on reliable retrieval, evidence-based outputs, bounded inference, and maintainable backend APIs.
 
-- 📫 How to reach me **suryaarulazhagu@gmail.com**
+[Portfolio and both targeted resumes](https://arulpathi-portfolio.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/arulpathi-a-4508a0252/) · [Email](mailto:suryaarulazhagu@gmail.com)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/arulpathi a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arulpathi a" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/ᴀʀᴜʟᴘᴀᴛʜɪ.ᴀ" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="ᴀʀᴜʟᴘᴀᴛʜɪ.ᴀ" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/ᴀʀᴜʟᴘᴀᴛʜɪ.ᴀ" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ᴀʀᴜʟᴘᴀᴛʜɪ.ᴀ" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/suryaaru2thc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="suryaaru2thc" height="30" width="40" /></a>
-</p>
+## Featured engineering projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+These are independent portfolio projects, deployed as public demonstrations with documented tests and limitations.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arulpathi&show_icons=true&locale=en&layout=compact" alt="arulpathi" /></p>
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| **TutorGPT** | PDF-grounded RAG, hybrid BM25/vector retrieval, verified citations, general chat, FastAPI, Next.js, PostgreSQL/pgvector | [Live app](https://tutorgpt-tawny.vercel.app/) · [Source](https://github.com/Arulpathi/tutor-gpt-rag) |
+| **Enterprise AI Operations Copilot** | Bounded LLM/deterministic tool routing, validated incident data, evidence and human-reviewed simulated recovery | [Live app](https://enterprise-ai-operations-copilot.streamlit.app/) · [Source](https://github.com/Arulpathi/enterprise-ai-operations-copilot) |
+| **LLM Reliability Workbench** | Local MiniLM/ONNX inference, NLI and BM25, claim evaluation, human review, and batch reports | [Live app](https://llm-reliability-workbench.streamlit.app/) · [Case study](https://arulpathi-portfolio.lovable.app/#projects) |
+| **Voice Activity Workbench** | CPU-based Silero VAD/ONNX, speech activity segmentation, and independently captured channel co-activity | [Live app](https://voice-activity-workbench.streamlit.app/) · [Source](https://github.com/Arulpathi/voice-activity-workbench) |
+| **AI Financial Coach** | Independent educational financial prototype, synthetic personas, rule-based score, scenario simulation and multi-provider fallback | [Live app](https://usbank-coach-ai.streamlit.app/) · [Source](https://github.com/Arulpathi/ai-financial-coach) |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arulpathi&show_icons=true&locale=en" alt="arulpathi" /></p>
+### Evaluation highlights
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arulpathi&" alt="arulpathi" /></p>
+- **TutorGPT:** 100% citation-quote verification across returned citations in a 16-case authored synthetic held-out live-Groq evaluation; zero observed session-isolation violations in that test. Not a general answer-accuracy claim.
+- **LLM Reliability Workbench:** 29/30 correct on a small held-out synthetic claim benchmark versus 12/30 for a simple lexical baseline.
+- **Operations Copilot:** 8/8 authored incident fixtures passed in local and mocked-router modes, with live Groq routing also verified. Simulation only, not real infrastructure remediation.
+
+## Technical toolkit
+
+- **Languages:** Python, C#, SQL, TypeScript, JavaScript
+- **AI/ML:** RAG, embeddings, BM25/RRF, LLM integration, NLI, ONNX Runtime, scikit-learn, Groq, Cloudflare Workers AI
+- **Backend/data:** FastAPI, Pydantic, ASP.NET Core, Entity Framework Core, PostgreSQL, SQL Server, SQLAlchemy, Alembic, pgvector, Qdrant
+- **Delivery:** Docker Compose, GitHub Actions, Azure DevOps, pytest, Playwright, Next.js, Streamlit, REST APIs
+
+## Experience
+
+- **Tata Consultancy Services (Aug 2025 – present):** Software Engineer / .NET Developer; contributing to WebFOCUS-to-ASP.NET Core modernization, C# services, SQL and banking API support.
+- **Samsung R&D (Oct 2023 – Mar 2024):** Software Engineer Intern; audio signal-processing research for single-talk, double-talk and silence detection.
+
+I value reproducible evaluation, trustworthy AI behavior, clear documentation, and useful software that people can try. Public demos run on bounded free-tier services and may need time to wake up.
+
