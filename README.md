@@ -70,6 +70,12 @@ These are independent portfolio projects, deployed as public demonstrations with
 - **LLM Reliability Workbench:** 29/30 correct on a small held-out synthetic claim benchmark versus 12/30 for a simple lexical baseline.
 - **Operations Copilot:** 8/8 authored incident fixtures passed in local and mocked-router modes, with live Groq routing also verified. Simulation only, not real infrastructure remediation.
 
+## 🎓 Certifications and skill badges
+
+- **Anthropic — [Claude Certified Developer - Foundations](https://www.credly.com/badges/da640591-6f94-4eae-8c10-4b03f9a48c13/public_url)** · Issued Dec 2026; expires Dec 2027.
+- **Anthropic — [Claude Certified Associate - Foundations](https://www.credly.com/badges/950d81af-283e-45a7-b812-b6e622896c2b/public_url)** · Issued Dec 2026; expires Dec 2027.
+- **Google Cloud — [Integrate Vertex AI Search and Conversation into Voice and Chat Apps Skill Badge](https://www.credly.com/badges/89c26796-a0f0-415d-bf4e-19732c50b0dd/public_url)** · Intermediate skill badge, Jan 2026.
+
 ## 👨‍💻 Experience
 
 - **Tata Consultancy Services (Aug 2025 – present):** Software Engineer / .NET Developer; contributing to WebFOCUS-to-ASP.NET Core modernization, C# services, SQL and banking API support.
